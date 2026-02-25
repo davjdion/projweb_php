@@ -1,0 +1,6 @@
+/vendor/
+*.sqlite
+.env
+.DS_Store
+.idea/
+composer.lock
